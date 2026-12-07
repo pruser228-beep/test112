@@ -1,2 +1,1 @@
-<Docktype HTML>
 Hello, my friend1! 
